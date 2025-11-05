@@ -6,6 +6,7 @@
 // @match        https://*/muppos/*
 // @match        https://*/index.html
 // @match        https://*/index-adesampa.html
+// @match        https://*.marketup.com/*
 // @updateURL    https://raw.githubusercontent.com/eriandsonazevedo/LogoNFE/main/PDF%20com%20Logo%20MarketUP%20NFE.user.js
 // @downloadURL  https://raw.githubusercontent.com/eriandsonazevedo/LogoNFE/main/PDF%20com%20Logo%20MarketUP%20NFE.user.js
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=marketup.com
@@ -269,7 +270,7 @@
     }
 
     // Função para capturar o blob PDF e extrair a chave de acesso (CORS BYPASS)
-    async function captureBlobPDF(timeout = 15000) {
+    async function captureBlobPDF(timeout = 20000) {
         return new Promise((resolve, reject) => {
             console.log("Iniciando captura de blob PDF...");
 
