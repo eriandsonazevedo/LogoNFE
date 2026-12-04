@@ -5,7 +5,7 @@
 // @description  Adiciona uma logo ao PDF da DANFE e compacta as páginas (cabeçalho reduzido a partir da pág. 2, informações complementares só na pág. 1)
 // @match        https://*/muppos/*
 // @match        https://*/index.html
-// @match        https://*/index-adesampa.html
+// @match        https://*/gestaosampa.com.br/*
 // @match        https://*.marketup.com/*
 // @updateURL    https://raw.githubusercontent.com/eriandsonazevedo/LogoNFE/main/PDF%20com%20Logo%20MarketUP%20NFE.user.js
 // @downloadURL  https://raw.githubusercontent.com/eriandsonazevedo/LogoNFE/main/PDF%20com%20Logo%20MarketUP%20NFE.user.js
